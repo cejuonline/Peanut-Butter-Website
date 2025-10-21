@@ -1,0 +1,1 @@
+This project involves creating a standalone website replicating the structure and content of the Wikipedia page on "Peanut Butter." The primary goal is to replicate its information in a user-friendly, modern design while maintaining the integrity of the content.
